@@ -1,7 +1,5 @@
 <div align="center">
 
-# `ma-tcha` -> moved
-
 Personnal use only, All projects and new work live here :
 
 <br/>
