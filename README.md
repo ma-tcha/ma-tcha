@@ -2,7 +2,7 @@
 
 # `ma-tcha` -> moved
 
-This GitHub account is archived. All projects and new work live here:
+Personnal use only, All projects and new work live here :
 
 <br/>
 
